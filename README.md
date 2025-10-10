@@ -38,8 +38,9 @@ Vamos treinar 5 modelos e ver qual performa sendo eles:
 #### Resumo dos Resultados
 ##### Modelo A   
 ![alt text](data/modelo-a.png)
-SMAPE: 4.13%
-MAE: 0.32
+SMAPE: 4.13%   
+MAE: 0.32   
+RMSE: 0.47   
 ##### Modelo B
 ![alt text](data/modelo-b.png)
 SMAPE: 22.18%   

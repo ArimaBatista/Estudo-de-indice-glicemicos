@@ -1,6 +1,5 @@
 # Previsão de Indice Glicemico Usando RNN
-> [!NOTE] 
-[apresentação](https://docs.google.com/presentation/d/16VHUA-MX_YEL5D2wMfLCC8STs2UrNPr1oYFlts7RJgk/edit?usp=sharing)
+> [Apresentação](https://docs.google.com/presentation/d/16VHUA-MX_YEL5D2wMfLCC8STs2UrNPr1oYFlts7RJgk/edit?usp=sharing)
 ## Introdução
 Segundo a Sociedade de Diabetes do Brasil existem cerca de 13 milhões de Brasileiros com Diabetes, esse número representa cerca de 6,9% da população do nosso país essa doença se caracteriza pelo problema do organismo de regular a glicose no sangue, com isso em mente vamos tentar predizer o índice glicêmico de uma pessoa através de índices glicêmicos anteriores para isso vamos usar ferramentas de aprendizado de máquina como modelo de RNN.
 ## Origem dos Dados
